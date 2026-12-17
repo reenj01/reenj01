@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ireen Jeang — Creative Technologist"></picture></p>
 
-<!--
-**reenj01/reenj01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><a href="https://ireenj.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="25%" alt="Portfolio"></picture></a><a href="https://www.instagram.com/ireenj.obj/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="25%" alt="Instagram"></picture></a><a href="https://www.linkedin.com/in/ireen-jeang/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="25%" alt="LinkedIn"></picture></a><a href="https://x.com/ireenjobj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" width="25%" alt="X"></picture></a></p>
 
-Here are some ideas to get you started:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-ach-dark.svg"><img src="assets/label-ach-light.svg" width="100%" alt="Achievements"></picture></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><a href="https://lnkd.in/p/gxVrjtGE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-1-dark.svg"><img src="assets/award-1-light.svg" width="25%" alt="1st Place"></picture></a><a href="https://lnkd.in/p/gqe2bvbT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-2-dark.svg"><img src="assets/award-2-light.svg" width="25%" alt="Best Use of Meta Quest"></picture></a><a href="https://lnkd.in/p/gtat9Kfv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-3-dark.svg"><img src="assets/award-3-light.svg" width="25%" alt="Best Use of Touchtronix"></picture></a><a href="https://lnkd.in/p/ggnV7ttw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-4-dark.svg"><img src="assets/award-4-light.svg" width="25%" alt="MIT HardMode"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-proj-dark.svg"><img src="assets/label-proj-light.svg" width="100%" alt="Selected projects"></picture></p>
+
+<p align="center"><a href="https://github.com/reenj01/ketchup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><img src="assets/project-1-light.svg" width="33.3%" alt="Dots by Ketchup"></picture></a><a href="https://github.com/reenj01/nodeLLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><img src="assets/project-2-light.svg" width="33.3%" alt="Node LLM"></picture></a><a href="https://reenj01.github.io/VisAI/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><img src="assets/project-3-light.svg" width="33.3%" alt="VisAI"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-tool-dark.svg"><img src="assets/label-tool-light.svg" width="100%" alt="Toolkit"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" width="100%" alt="Toolkit: Python, JavaScript, HTML/CSS, C++, Figma, Fusion 360, Blender, Premiere Pro, InDesign, Illustrator, Arduino, Arduino Uno Q, Raspberry Pi, 3D Printing, Laser Cutting; English, Korean"></picture></p>
